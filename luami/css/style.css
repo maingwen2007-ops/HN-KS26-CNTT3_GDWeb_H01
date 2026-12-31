@@ -2,6 +2,9 @@
 
 /* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
 /* HOAN_THIEN */
+* {
+  box-sizing:border-box;
+}
 
 /* ===== Mục 4.4: định dạng chung ===== */
 
@@ -17,10 +20,13 @@ body {
 
 h1 {
   color:#b45309;
+  font-size: 2rem;
 }
 
 .main-nav a {
   /* HOAN_THIEN */
+  color: #3f2a1d;
+  text-decoration: none;
 }
 
 /* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */
@@ -49,7 +55,8 @@ btn {
 /* ===== Mục 4.5: Box Model và Position ===== */
 
 .container {
-  /* HOAN_THIEN */
+  Width: 90%;
+  Max-width: 1200px;
 }
 
 .card {
