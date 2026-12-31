@@ -5,7 +5,7 @@
 - **Lớp: CNTT3**
 - **[Link repository](https://github.com/maingwen2007-ops/HN-KS26-CNTT3_GDWeb_H01)**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): Gemini**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng: https://share.gemini.google/f2MxWHqrplFa**
 
 ## 4.7. Responsive mobile-first
 
